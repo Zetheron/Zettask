@@ -16,7 +16,7 @@
     monochrome: 'Monochrome'
   };
 
-  var HERO_RING_CIRC = 125.66;
+  var HERO_RING_CIRC = 106.81;
   var BENTO_RING_CIRC = 289.03;
 
   var COPY = {
@@ -26,99 +26,101 @@
       navSolutions: 'Solusi',
       navPrinciples: 'Prinsip',
       navPrivacy: 'Privasi',
-      navDelete: 'Hapus Akun',
+      navDelete: 'Hapus akun',
       navDownloadApk: 'Unduh APK',
       navOpenWeb: 'Buka Web App',
 
-      heroBadge: 'Android Beta • 100% Gratis & Offline-First',
-      heroTitleMain: 'Atur harimu.',
-      heroTitleSub: 'Selesaikan tanpa distraksi.',
+      heroBadge: 'Android Beta · Gratis & offline-first',
+      heroTitleMain: 'Atur harimu',
+      heroTitleSub: 'Selesaikan tanpa distraksi',
       heroLead:
-        'Timeline tugas harian dengan sub-tugas Cancel & Undo, Focus Timer bawaan, serta kanvas AMOLED Pure Black #000000. Cepat dibuka dan tersimpan langsung di perangkat Anda.',
+        'Timeline tugas harian dengan sub-tugas Cancel & Undo, Focus Timer lokal, dan mode AMOLED Pure Black #000000. Langsung berjalan di perangkat Anda tanpa wajib login.',
       heroCtaWeb: 'Buka Web App',
       heroCtaApk: 'Unduh APK Beta',
-      heroPill1: 'Offline SQLite',
-      heroPill3: '16 Bahasa',
-      heroPill4: 'Tanpa Wajib Login',
+      heroFact1Label: 'Penyimpanan',
+      heroFact2Label: 'Layar OLED',
+      heroFact3Label: 'Lokalisasi',
+      heroPill3: '16 bahasa',
 
-      heroNotifMeta: 'Pengingat · 13:30',
-      heroNotifTitle: 'Persiapan Rilis Android',
-      heroNotifSub1: '○ Uji kontras AMOLED #000000',
-      heroNotifSub2: '○ Cek alarm pengingat lokal',
-      heroCardTitle: 'Timeline Hari Ini',
+      heroCardTitle: 'Timeline hari ini',
       heroSubHeader: 'Sub-tugas aktif',
       heroSubDoneItem: 'Susun skema database SQLite lokal',
       heroSubCancelItem: 'Tambahkan SDK iklan pihak ketiga',
+      heroSubCancelAction: 'Batalkan',
+      heroSubRestoreAction: 'Pulihkan',
       heroSubToast: 'Dibatalkan · Dikecualikan dari progres',
       heroFloatRingSub: 'Progres harian',
 
       timerStart: 'Mulai',
       timerPause: 'Jeda',
 
-      solKicker: 'Solusi',
+      solKicker: '01 · Solusi',
       solTitle: 'Dirancang untuk ritme kerja yang tenang dan terukur',
       solSub:
         'Tiga fondasi praktis yang membuat pencatatan harian di Web maupun Android terasa ringan sejak detik pertama dibuka.',
-      sol1Title: 'Penyimpanan Lokal Offline-First',
+      sol1Title: 'Penyimpanan lokal offline-first',
       sol1Desc:
         'Bekerja penuh tanpa sinyal internet menggunakan SQLite di Android dan penyimpanan lokal di Web. Tidak ada paksaan membuat akun sebelum mencatat.',
-      sol2Title: 'Sub-tugas Cerdas (Cancel & Undo)',
+      sol2Title: 'Sub-tugas dengan Cancel & Undo',
       sol2Desc:
         'Rencana berubah di tengah hari? Batalkan sub-tugas tanpa menghapus riwayatnya dan tanpa merusak persentase penyelesaian tugas utama.',
       sol3Title: 'Material You & AMOLED #000000',
       sol3Desc:
-        'Menyatu dengan palet Dynamic Color Android 12+, hemat baterai di layar OLED lewat kanvas hitam murni #000000, serta memiliki 5 warna aksen pilihan.',
+        'Menyatu dengan palet Dynamic Color Android 12+, hemat daya di layar OLED lewat kanvas hitam murni #000000, serta menyediakan 5 warna aksen pilihan.',
 
-      featKicker: 'Fitur Interaktif',
-      featTitle: 'Coba langsung fitur inti Zettask di halaman ini',
+      featKicker: '02 · Fitur interaktif',
+      featTitle: 'Coba langsung alat kerja inti Zettask di halaman ini',
       featSub:
-        'Setiap kartu di bawah ini aktif dan interaktif. Batalkan sub-tugas, jalankan pengatur waktu fokus, atau ganti warna seluruh halaman.',
+        'Setiap panel di bawah ini aktif. Batalkan sub-tugas, jalankan sesi fokus, atau ubah tema seluruh halaman.',
 
-      bento1Parent: 'Persiapan Rilis Produk',
+      bento1Parent: 'Persiapan rilis produk',
       bento1Toast: 'Sub-tugas dibatalkan · Dikecualikan dari progres',
       bento1Undo: 'Urungkan',
-      bento1Title: 'Sub-tugas dengan Cancel (✕) & Undo Snackbar',
+      bento1Title: 'Sub-tugas dengan Cancel & Undo 5 detik',
       bento1Desc:
-        'Klik centang atau tombol ✕ di atas. Sub-tugas yang dibatalkan langsung dikecualikan dari hitungan progres aktif dan dilengkapi tombol Urungkan.',
+        'Klik centang atau batalkan item di atas. Sub-tugas yang dibatalkan dikecualikan dari hitungan progres aktif dan memunculkan bilah Urungkan.',
 
-      bento2Title: 'Focus Timer (Pomodoro & Stopwatch)',
+      bento2Title: 'Focus Timer bawaan',
       bento2Desc:
-        'Mulai sesi fokus 25 menit, istirahat singkat 5 menit, atau hitung waktu kerja secara presisi tanpa berpindah tab.',
+        'Mulai sesi fokus 25 menit, jeda singkat 5 menit, atau hitung durasi kerja terbuka tanpa berpindah halaman.',
 
-      bento3CompletedLabel: 'Tugas Demo Selesai',
-      bento3TriggerBtn: 'Centang Tugas Berikutnya',
-      bento3Title: 'Live Progress Ring & Statistik Konsistensi',
+      bento3CompletedLabel: 'Tugas demo selesai',
+      bento3TriggerBtn: 'Centang tugas berikutnya',
+      bento3Title: 'Grafik progres real-time',
       bento3Desc:
-        'Grafik cincin vektor mulus dengan angka tabular-nums yang terhubung langsung ke penyelesaian daftar tugas Anda secara real-time.',
+        'Cincin progres vektor dengan angka tabular yang terhubung langsung ke status daftar tugas Anda.',
 
-      studioSurfaceLabel: 'MODE KANVAS',
-      studioAccentLabel: '5 WARNA AKSEN HALAMAN',
-      bento4Title: 'Theme Studio (Light, Dark, AMOLED & 5 Aksen)',
+      studioSurfaceLabel: 'Mode kanvas',
+      studioAccentLabel: 'Warna aksen halaman',
+      bento4Title: 'Light, Dark, AMOLED & 5 warna aksen',
       bento4Desc:
-        'Klik salah satu warna aksen atau mode latar di atas untuk mengubah tampilan seluruh halaman ini sekaligus menyimpannya ke Zettask Web App.',
+        'Pilih warna aksen atau mode latar di atas untuk mengubah tampilan halaman ini sekaligus menyimpannya ke Zettask Web App.',
 
-      prinKicker: 'Prinsip & Ekosistem Android',
-      prinTitle: 'Janji privasi tegas dan akses cepat dari layar beranda',
+      prinKicker: '03 · Prinsip & widget Android',
+      prinTitle: 'Privasi jelas dan akses langsung dari layar utama',
       prinSub:
-        'Dibangun tanpa iklan dan dilengkapi widget layar beranda Android agar agenda hari ini selalu terlihat dalam sekali pandang.',
-      prin1Title: 'Tanpa Iklan & Tanpa Keramaian',
+        'Dibangun bebas iklan dan dilengkapi widget layar beranda Android agar agenda hari ini terlihat dalam sekali pandang.',
+      prin1Meta: 'Gratis · Tanpa iklan',
+      prin1Title: 'Ruang kerja bersih dari distraksi',
       prin1Desc:
-        'Nol banner promosi, nol pop-up pengganggu, dan nol SDK pelacak lintas aplikasi. Ruang layar murni didedikasikan untuk daftar tugas Anda.',
-      prin2Title: 'Data Sepenuhnya Milik Anda',
+        'Nol banner promosi, nol pop-up pengganggu, dan nol SDK pelacak lintas aplikasi. Layar murni didedikasikan untuk jadwal Anda.',
+      prin2Meta: 'Offline-first · Ekspor CSV',
+      prin2Title: 'Data sepenuhnya milik Anda',
       prin2Desc:
-        'Tersimpan aman di perangkat lokal, dapat diekspor ke CSV kapan saja, dan tidak pernah mengunci akses catatan Anda di balik kewajiban login.',
-      prin3Title: 'Terbuka Instan & Responsif',
+        'Tersimpan aman di perangkat lokal, dapat diekspor ke CSV kapan saja, dan tidak pernah mengunci catatan Anda di balik kewajiban login.',
+      prin3Meta: '60fps · Kunci biometrik',
+      prin3Title: 'Terbuka instan saat dibutuhkan',
       prin3Desc:
-        'Pembacaan database lokal yang instan dipadukan dengan transisi pegas ringan dan kunci keamanan biometrik bawaan Android.',
+        'Pembacaan database lokal yang cepat dipadukan dengan kunci keamanan biometrik bawaan sistem operasi Android.',
 
       widgetBadge: 'Android Home Screen Widget',
       widgetTitle: 'Centang agenda hari ini langsung dari layar utama Android',
       widgetDesc:
-        'Hadir dalam tiga gaya permukaan: Standard terang bersih, AMOLED hitam pekat #000000, dan Translucent yang menyatu dengan wallpaper favorit Anda.',
+        'Tersedia dalam tiga permukaan: Standard terang bersih, AMOLED hitam murni #000000, dan Translucent yang menyatu dengan wallpaper perangkat.',
       widgetCtaApk: 'Pasang APK Android Beta',
       widgetCtaWeb: 'Coba Zettask Web',
       widgetSysDate: 'Sabtu, 28 Nov',
-      widgetHeader: 'Zettask · Hari Ini',
+      widgetHeader: 'Zettask · Hari ini',
       widgetItem1: 'Olahraga pagi 25 menit',
       widgetItem2: 'Sinkronisasi desain produk',
       widgetItem3: 'Bayar tagihan internet',
@@ -126,13 +128,13 @@
       footerDesc:
         'Aplikasi daftar tugas timeline harian offline-first untuk Android dan Web. Dibangun oleh Zetheron dengan fokus pada kecepatan, kejelasan, dan privasi.',
       footerColProduct: 'Produk',
-      footerColLegal: 'Kepatuhan & Kontak',
+      footerColLegal: 'Kepatuhan & kontak',
       footerLinkWeb: 'Zettask Web App',
       footerLinkReleases: 'GitHub Releases (APK Beta)',
       footerLinkRepo: 'Repositori GitHub',
       footerLinkPrivacy: 'Kebijakan Privasi',
       footerLinkDelete: 'Permintaan Hapus Akun',
-      footerBottomRight: 'Offline-First · Android & Web'
+      footerBottomRight: 'Offline-first · Android & Web'
     },
     en: {
       skipLink: 'Skip to main content',
@@ -140,95 +142,97 @@
       navSolutions: 'Solutions',
       navPrinciples: 'Principles',
       navPrivacy: 'Privacy',
-      navDelete: 'Delete Account',
+      navDelete: 'Delete account',
       navDownloadApk: 'Download APK',
       navOpenWeb: 'Open Web App',
 
-      heroBadge: 'Android Beta • 100% Free & Offline-First',
-      heroTitleMain: 'Plan your day.',
-      heroTitleSub: 'Finish without noise.',
+      heroBadge: 'Android Beta · Free & offline-first',
+      heroTitleMain: 'Plan your day',
+      heroTitleSub: 'Finish without noise',
       heroLead:
-        'Daily task timeline with Cancel & Undo sub-tasks, a built-in Focus Timer, and a true #000000 AMOLED Pure Black canvas. Opens in an instant and stays local on your device.',
+        'Daily task timeline with Cancel & Undo sub-tasks, a local Focus Timer, and a true #000000 AMOLED Pure Black canvas. Runs on your device with no forced sign-in.',
       heroCtaWeb: 'Open Web App',
       heroCtaApk: 'Download Beta APK',
-      heroPill1: 'Offline SQLite',
-      heroPill3: '16 Languages',
-      heroPill4: 'No Forced Login',
+      heroFact1Label: 'Storage',
+      heroFact2Label: 'OLED canvas',
+      heroFact3Label: 'Localization',
+      heroPill3: '16 languages',
 
-      heroNotifMeta: 'Reminder · 13:30',
-      heroNotifTitle: 'Android Release Prep',
-      heroNotifSub1: '○ Verify AMOLED #000000 contrast',
-      heroNotifSub2: '○ Test exact local reminder alarm',
-      heroCardTitle: "Today's Timeline",
+      heroCardTitle: "Today's timeline",
       heroSubHeader: 'Active sub-tasks',
       heroSubDoneItem: 'Finalize local SQLite schema',
       heroSubCancelItem: 'Add third-party ad tracker SDK',
+      heroSubCancelAction: 'Cancel',
+      heroSubRestoreAction: 'Restore',
       heroSubToast: 'Cancelled · Excluded from progress',
       heroFloatRingSub: 'Daily progress',
 
       timerStart: 'Start',
       timerPause: 'Pause',
 
-      solKicker: 'Solutions',
+      solKicker: '01 · Solutions',
       solTitle: 'Built for a calm, measurable daily workflow',
       solSub:
         'Three practical foundations that keep daily planning fast on both Web and Android the moment you open it.',
-      sol1Title: 'Local Offline-First Storage',
+      sol1Title: 'Local offline-first storage',
       sol1Desc:
-        'Works reliably with zero internet using SQLite on Android and local storage on Web. No forced account creation before you start planning.',
-      sol2Title: 'Smart Sub-tasks (Cancel & Undo)',
+        'Works with zero internet using SQLite on Android and local storage on Web. No forced account creation before you start planning.',
+      sol2Title: 'Sub-tasks with Cancel & Undo',
       sol2Desc:
         'Plans shifted mid-day? Cancel a sub-task without deleting history and without distorting your active completion percentage.',
       sol3Title: 'Material You & AMOLED #000000',
       sol3Desc:
-        'Adapts to Android 12+ Dynamic Color palettes, saves OLED power with a true #000000 black canvas, and ships with 5 custom accents.',
+        'Adapts to Android 12+ Dynamic Color palettes, saves OLED power with a true #000000 black canvas, and includes 5 custom accents.',
 
-      featKicker: 'Interactive Features',
+      featKicker: '02 · Interactive features',
       featTitle: 'Test core Zettask tools right on this page',
       featSub:
-        'Every card below is live. Cancel sub-tasks, run a focus session, or re-theme the entire page in one click.',
+        'Every panel below is live. Cancel sub-tasks, run a focus block, or recolor the entire page.',
 
-      bento1Parent: 'Product Release Checklist',
+      bento1Parent: 'Product release checklist',
       bento1Toast: 'Sub-task cancelled · Excluded from active progress',
       bento1Undo: 'Undo',
-      bento1Title: 'Sub-tasks with Cancel (✕) & Undo Snackbar',
+      bento1Title: 'Sub-tasks with 5-second Cancel & Undo',
       bento1Desc:
-        'Click any checkbox or ✕ button above. Cancelled sub-tasks are excluded from active progress math and trigger an instant Undo bar.',
+        'Check or cancel any item above. Cancelled sub-tasks are excluded from active progress math and show an Undo bar.',
 
-      bento2Title: 'Focus Timer (Pomodoro & Stopwatch)',
+      bento2Title: 'Built-in Focus Timer',
       bento2Desc:
-        'Run a 25-minute focus block, take a 5-minute breather, or track open-ended work sessions without leaving your task view.',
+        'Run a 25-minute focus block, take a 5-minute break, or track open-ended work sessions without leaving your task view.',
 
-      bento3CompletedLabel: 'Completed Demo Tasks',
-      bento3TriggerBtn: 'Complete Next Task',
-      bento3Title: 'Live Progress Ring & Consistency Stats',
+      bento3CompletedLabel: 'Completed demo tasks',
+      bento3TriggerBtn: 'Complete next task',
+      bento3Title: 'Real-time progress ring',
       bento3Desc:
-        'Smooth vector ring animation with crisp tabular-nums counters wired directly to your live task completion state.',
+        'Vector ring progress with tabular figures wired directly to your live task completion state.',
 
-      studioSurfaceLabel: 'CANVAS MODE',
-      studioAccentLabel: '5 LIVE PAGE ACCENTS',
-      bento4Title: 'Theme Studio (Light, Dark, AMOLED & 5 Accents)',
+      studioSurfaceLabel: 'Canvas mode',
+      studioAccentLabel: 'Page accent color',
+      bento4Title: 'Light, Dark, AMOLED & 5 accents',
       bento4Desc:
-        'Pick any accent dot or canvas mode above to recolor this entire landing page live and sync your choice into Zettask Web App.',
+        'Select any accent swatch or canvas mode above to recolor this page and save your preference into Zettask Web App.',
 
-      prinKicker: 'Principles & Android Ecosystem',
-      prinTitle: 'Clear privacy promises and home screen speed',
+      prinKicker: '03 · Principles & Android widget',
+      prinTitle: 'Clear privacy promises and home screen access',
       prinSub:
-        'Built completely ad-free and paired with native Android home screen widgets so today’s schedule stays one glance away.',
-      prin1Title: 'No Ads & No Clutter',
+        'Built ad-free and paired with native Android home screen widgets so today’s schedule stays one glance away.',
+      prin1Meta: 'Free · Zero ads',
+      prin1Title: 'Distraction-free workspace',
       prin1Desc:
         'Zero ad banners, zero promo pop-ups, and zero cross-app tracking SDKs. Every pixel belongs to your daily schedule.',
-      prin2Title: 'Your Data Stays Yours',
+      prin2Meta: 'Offline-first · CSV export',
+      prin2Title: 'Your data stays yours',
       prin2Desc:
         'Stored locally on your device, exportable to CSV anytime, and never locked behind mandatory cloud sign-ins.',
-      prin3Title: 'Instant Speed & 60fps Motion',
+      prin3Meta: '60fps · Biometric lock',
+      prin3Title: 'Opens the instant you need it',
       prin3Desc:
-        'Direct local database reads paired with responsive spring transitions and native Android biometric app lock.',
+        'Direct local database reads paired with native Android biometric app lock protection.',
 
       widgetBadge: 'Android Home Screen Widget',
       widgetTitle: 'Check off today’s tasks straight from your Android home screen',
       widgetDesc:
-        'Available in three crisp finishes: clean light Standard, true #000000 AMOLED black, and Translucent glass that blends into your wallpaper.',
+        'Available in three finishes: clean light Standard, true #000000 AMOLED black, and Translucent glass over your wallpaper.',
       widgetCtaApk: 'Install Android Beta APK',
       widgetCtaWeb: 'Launch Zettask Web',
       widgetSysDate: 'Saturday, Nov 28',
@@ -240,13 +244,13 @@
       footerDesc:
         'Offline-first daily timeline to-do list for Android and Web. Built by Zetheron with a focus on speed, clarity, and privacy.',
       footerColProduct: 'Product',
-      footerColLegal: 'Compliance & Contact',
+      footerColLegal: 'Compliance & contact',
       footerLinkWeb: 'Zettask Web App',
       footerLinkReleases: 'GitHub Releases (Beta APK)',
       footerLinkRepo: 'GitHub Repository',
       footerLinkPrivacy: 'Privacy Policy',
       footerLinkDelete: 'Account Deletion Request',
-      footerBottomRight: 'Offline-First · Android & Web'
+      footerBottomRight: 'Offline-first · Android & Web'
     }
   };
 
@@ -346,9 +350,6 @@
 
   var demoState = loadDemoState();
 
-  /* =========================
-     Theme, Accent & Language Engine
-     ========================= */
   function detectInitialLang() {
     var params = new URLSearchParams(window.location.search);
     var q = params.get('lang');
@@ -386,7 +387,7 @@
 
     var metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      var map = { light: '#F5F5F4', dark: '#0D0F13', amoled: '#000000' };
+      var map = { light: '#FAFAFA', dark: '#121214', amoled: '#000000' };
       metaTheme.setAttribute('content', map[activeTheme]);
     }
 
@@ -453,7 +454,7 @@
         });
       }
 
-      updateLiveDatesAndGreeting();
+      updateLiveDates();
       renderHeroTasks();
       renderBentoSubtasks();
       syncHeroTimerButtonLabel();
@@ -467,7 +468,7 @@
       window.setTimeout(function () {
         commitLang();
         document.documentElement.classList.remove('is-lang-fading');
-      }, 130);
+      }, 120);
     } else {
       commitLang();
     }
@@ -513,99 +514,22 @@
     }
   }
 
-  function updateLiveDatesAndGreeting() {
+  function updateLiveDates() {
     var now = new Date();
     var dateEl = document.getElementById('hero-mock-date');
 
     if (dateEl && typeof Intl !== 'undefined' && Intl.DateTimeFormat) {
       try {
         dateEl.textContent = new Intl.DateTimeFormat(activeLang === 'en' ? 'en-US' : 'id-ID', {
-          weekday: 'short',
+          weekday: 'long',
           day: 'numeric',
           month: 'short'
-        }).format(now).toUpperCase();
+        }).format(now);
       } catch (_) {}
     }
 
     renderHeroDateStrip();
     syncHeroSubtaskBadge();
-  }
-
-  /* =========================
-     Mouse-Move Radial Spotlight + Scroll Depth Parallax
-     ========================= */
-  function initHeroParallaxAndSpotlight() {
-    var stage = document.getElementById('hero-spotlight-stage');
-    var archGrid = document.getElementById('hero-arch-grid');
-    var progressBar = document.getElementById('scroll-progress');
-    var floatCards = document.querySelectorAll('[data-parallax-y]');
-    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    var mouseOffsetX = 0;
-    var mouseOffsetY = 0;
-    var scrollYVal = window.scrollY || 0;
-    var rafPending = false;
-
-    function applyTransforms() {
-      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      if (progressBar) {
-        var ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollYVal / docHeight)) : 0;
-        progressBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
-      }
-
-      if (!reducedMotion) {
-        if (archGrid) {
-          var gridShiftY = Math.min(scrollYVal * 0.1, 28);
-          archGrid.style.transform =
-            'translate3d(' + (mouseOffsetX * -6).toFixed(1) + 'px, ' + (gridShiftY + mouseOffsetY * -6).toFixed(1) + 'px, 0)';
-        }
-
-        if (window.innerWidth > 1080) {
-          var cappedScroll = Math.min(scrollYVal, 520) / 520;
-          floatCards.forEach(function (el) {
-            var py = parseFloat(el.getAttribute('data-parallax-y') || '0');
-            var pm = parseFloat(el.getAttribute('data-parallax-mouse') || '0');
-            var tx = mouseOffsetX * pm;
-            var ty = cappedScroll * py + mouseOffsetY * pm;
-            el.style.transform = 'translate3d(' + tx.toFixed(1) + 'px, ' + ty.toFixed(1) + 'px, 0)';
-          });
-        }
-      }
-
-      rafPending = false;
-    }
-
-    function requestTick() {
-      if (!rafPending) {
-        rafPending = true;
-        window.requestAnimationFrame(applyTransforms);
-      }
-    }
-
-    if (stage && !reducedMotion) {
-      stage.addEventListener('pointermove', function (e) {
-        var rect = stage.getBoundingClientRect();
-        var relX = ((e.clientX - rect.left) / rect.width) * 100;
-        var relY = ((e.clientY - rect.top) / rect.height) * 100;
-        stage.style.setProperty('--spot-x', relX.toFixed(1) + '%');
-        stage.style.setProperty('--spot-y', relY.toFixed(1) + '%');
-
-        mouseOffsetX = (e.clientX - rect.left) / rect.width - 0.5;
-        mouseOffsetY = (e.clientY - rect.top) / rect.height - 0.5;
-        requestTick();
-      });
-    }
-
-    window.addEventListener(
-      'scroll',
-      function () {
-        scrollYVal = window.scrollY || document.documentElement.scrollTop || 0;
-        requestTick();
-      },
-      { passive: true }
-    );
-
-    applyTransforms();
   }
 
   function syncHeroSubtaskBadge() {
@@ -615,15 +539,16 @@
     var btn = document.getElementById('hero-sub-cancel-btn');
     if (!row || !badge || !icon || !btn) return;
 
+    var dict = COPY[activeLang] || COPY.id;
     var isCancelled = row.getAttribute('data-cancelled') === 'true';
     if (isCancelled) {
       badge.textContent = '1/1 · 100%';
       icon.textContent = '✕';
-      btn.textContent = '↺';
+      btn.textContent = dict.heroSubRestoreAction;
     } else {
       badge.textContent = '1/2 · 50%';
-      icon.textContent = '○';
-      btn.textContent = '✕';
+      icon.textContent = '';
+      btn.textContent = dict.heroSubCancelAction;
     }
   }
 
@@ -678,7 +603,7 @@
     var heroCircle = document.getElementById('hero-ring-circle');
 
     if (heroCounter) heroCounter.textContent = done + '/' + total;
-    if (heroTimelineBar) heroTimelineBar.style.width = pct + '%';
+    if (heroTimelineBar) heroTimelineBar.style.transform = 'scaleX(' + (pct / 100).toFixed(3) + ')';
     if (heroPct) heroPct.textContent = pct + '%';
     if (heroDoneLabel) {
       heroDoneLabel.textContent = activeLang === 'en' ? (done + ' completed') : (done + ' selesai');
@@ -700,7 +625,7 @@
   }
 
   /* =========================
-     Bento 1: Sub-tasks Cancel (✕) & Sliding Undo Snackbar
+     Bento 1: Sub-tasks Cancel & Sliding Undo Snackbar
      ========================= */
   var bentoUndoTimer = null;
   var lastCancelledSubId = null;
@@ -741,9 +666,11 @@
 
       var cancelBtn = document.createElement('button');
       cancelBtn.type = 'button';
-      cancelBtn.className = 'b-sub-cancel-btn spring-btn';
+      cancelBtn.className = 'b-sub-cancel-btn';
       cancelBtn.setAttribute('data-bento-sub-cancel', sub.id);
-      cancelBtn.textContent = sub.cancelled ? '↺' : '✕';
+      cancelBtn.textContent = sub.cancelled
+        ? (activeLang === 'en' ? 'Restore' : 'Pulihkan')
+        : '✕';
       cancelBtn.title = sub.cancelled
         ? (activeLang === 'en' ? 'Restore sub-task' : 'Pulihkan sub-tugas')
         : (activeLang === 'en' ? 'Cancel sub-task' : 'Batalkan sub-tugas');
@@ -794,7 +721,6 @@
   }
 
   function initInteractiveWidgets() {
-    // Hero Date Strip selection
     var dateStrip = document.getElementById('hero-date-strip');
     if (dateStrip) {
       dateStrip.addEventListener('click', function (e) {
@@ -805,7 +731,6 @@
       });
     }
 
-    // Hero live task list toggle
     var heroList = document.getElementById('hero-task-list');
     if (heroList) {
       heroList.addEventListener('click', function (e) {
@@ -821,7 +746,6 @@
       });
     }
 
-    // Hero embedded Sub-task Cancel (✕) & Undo
     var heroSubCancelBtn = document.getElementById('hero-sub-cancel-btn');
     var heroSubRow = document.getElementById('hero-cancellable-sub');
     var heroSubToast = document.getElementById('hero-sub-toast');
@@ -856,7 +780,6 @@
       });
     }
 
-    // Hero Floating Focus Timer Pill
     var heroDigits = document.getElementById('hero-timer-digits');
     var heroToggle = document.getElementById('hero-timer-toggle');
     var heroDot = document.getElementById('hero-timer-dot');
@@ -887,7 +810,6 @@
       });
     }
 
-    // Bento 1: Subtask toggle, cancel & undo
     var bentoSubList = document.getElementById('bento-subtask-list');
     var bentoUndoBtn = document.getElementById('bento-undo-btn');
     var bentoSnackbar = document.getElementById('bento-snackbar');
@@ -939,7 +861,6 @@
       });
     }
 
-    // Bento 2: Multi-mode Focus Timer
     var bentoModes = document.getElementById('bento-timer-modes');
     var bentoReadout = document.getElementById('bento-clock-readout');
     var bentoToggle = document.getElementById('bento-clock-toggle');
@@ -992,7 +913,6 @@
       });
     }
 
-    // Bento 3: Step task completion trigger
     var stepTaskBtn = document.getElementById('bento-step-task-btn');
     if (stepTaskBtn) {
       stepTaskBtn.addEventListener('click', function () {
@@ -1009,7 +929,6 @@
       });
     }
 
-    // Bento 4: Live Page-Wide Theme Studio
     var studio = document.getElementById('bento-theme-studio');
     if (studio) {
       studio.addEventListener('click', function (e) {
@@ -1025,7 +944,6 @@
       });
     }
 
-    // Section 4: Android Home Screen Widget interactive preview
     var widgetStyleWrap = document.getElementById('android-widget-styles');
     var homeWidget = document.getElementById('zettask-home-widget');
     var zhwList = document.getElementById('zhw-task-list');
@@ -1057,7 +975,7 @@
   }
 
   /* =========================
-     IntersectionObserver Scroll Reveal
+     Disciplined Scroll Reveal
      ========================= */
   function initScrollReveal() {
     var targets = document.querySelectorAll('[data-reveal]');
@@ -1077,7 +995,7 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -32px 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
     );
 
     targets.forEach(function (el) {
@@ -1113,7 +1031,6 @@
   applyAccent(activeAccent, false);
   applyLang(activeLang, false, false);
 
-  initHeroParallaxAndSpotlight();
   initInteractiveWidgets();
   initScrollReveal();
 })();

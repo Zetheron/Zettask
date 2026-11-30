@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zettask — Atur harimu. Selesaikan tanpa distraksi.</title>
+  <title>Zettask — Atur harimu, selesaikan tanpa distraksi</title>
   <meta name="description" content="Zettask oleh Zetheron: daftar tugas harian offline-first, sub-tugas Cancel & Undo, Focus Timer, Material You, dan AMOLED Pure Black untuk Web & Android." />
-  <meta name="theme-color" content="#F5F5F4" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0A0A'/%3E%3Ccircle cx='18.5' cy='18.5' r='5.5' fill='%233B5BDB'/%3E%3Cpath d='M29 18.5H47L19 45.5H47' stroke='%23FFFFFF' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#FAFAFA" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141416'/%3E%3Ccircle cx='18.5' cy='18.5' r='5.5' fill='%233B5BDB'/%3E%3Cpath d='M29 18.5H47L19 45.5H47' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -34,23 +34,20 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body
-  data-title-id="Zettask — Atur harimu. Selesaikan tanpa distraksi."
-  data-title-en="Zettask — Plan your day. Finish without noise."
+  data-title-id="Zettask — Atur harimu, selesaikan tanpa distraksi"
+  data-title-en="Zettask — Plan your day, finish without noise"
 >
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Lompat ke konten utama</a>
 
-  <!-- 1. STICKY HEADER TRANSPARAN BERTEKSTUR -->
+  <!-- 1. QUIET STICKY NAVBAR -->
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./index.html" aria-label="Zettask Home">
-        <span class="brand-z-shell" aria-hidden="true">
-          <svg class="brand-logo" viewBox="0 0 64 64" fill="none">
-            <rect width="64" height="64" rx="16" fill="#0A0A0A" />
-            <circle cx="18.5" cy="18.5" r="6" class="brand-logo-dot" />
-            <path d="M29 18.5H47L19 45.5H47" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </span>
+        <svg class="brand-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#141416" />
+          <circle cx="18.5" cy="18.5" r="5.5" class="brand-logo-dot" />
+          <path d="M29 18.5H47L19 45.5H47" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
         <span class="brand-wordmark">Zettask</span>
       </a>
 
@@ -59,7 +56,7 @@
         <a class="nav-link" href="#solutions" data-i18n="navSolutions">Solusi</a>
         <a class="nav-link" href="#principles" data-i18n="navPrinciples">Prinsip</a>
         <a class="nav-link" href="./privacy-policy.html" data-i18n="navPrivacy">Privasi</a>
-        <a class="nav-link" href="./delete-account.html" data-i18n="navDelete">Hapus Akun</a>
+        <a class="nav-link" href="./delete-account.html" data-i18n="navDelete">Hapus akun</a>
       </nav>
 
       <div class="header-controls">
@@ -75,10 +72,10 @@
           aria-pressed="false"
           aria-label="Ganti tema tampilan"
         >
-          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
           </svg>
-          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4" />
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
           </svg>
@@ -86,7 +83,7 @@
         </button>
 
         <a
-          class="nav-btn-apk"
+          class="nav-link-quiet"
           href="https://github.com/Zetheron/Zettask/releases/latest"
           target="_blank"
           rel="noopener noreferrer"
@@ -95,7 +92,7 @@
           Unduh APK
         </a>
 
-        <a class="nav-btn-webapp spring-btn" href="./app.html" data-i18n="navOpenWeb">
+        <a class="nav-btn-webapp" href="./app.html" data-i18n="navOpenWeb">
           Buka Web App
         </a>
       </div>
@@ -103,182 +100,154 @@
   </header>
 
   <main id="main-content" class="lang-fade-target">
-    <!-- 2. HERO SECTION: ORISINAL ZETTASK — MATERIAL 3 EXPRESSIVE -->
+    <!-- 2. HERO SECTION: ASYMMETRIC SPLIT + GROUNDED DAILY TIMELINE PREVIEW -->
     <section class="hero-section" id="top">
       <div class="container">
-        <div class="hero-stage" id="hero-spotlight-stage">
-          <!-- Hairline Architectural Grid + Radial Tonal Spotlight -->
-          <div class="hero-arch-grid" id="hero-arch-grid" aria-hidden="true"></div>
-          <div class="hero-mouse-glow" id="hero-mouse-glow" aria-hidden="true"></div>
+        <div class="hero-grid-m3">
+          <!-- Left Column: Calm Space, Clear Headline, Two Actions -->
+          <div class="hero-copy-col hero-enter">
+            <p class="hero-kicker mono" data-i18n="heroBadge">
+              Android Beta · Gratis &amp; offline-first
+            </p>
 
-          <div class="hero-grid-m3">
-            <!-- LEFT COLUMN: CONTENT & ACTIONS (LEFT-ALIGNED ON DESKTOP) -->
-            <div class="hero-copy-col">
-              <div class="hero-beta-badge entrance-1">
-                <span class="pulse-green-dot" aria-hidden="true"></span>
-                <span data-i18n="heroBadge">Android Beta • 100% Gratis &amp; Offline-First</span>
-              </div>
+            <h1 class="hero-headline">
+              <span class="headline-ink" data-i18n="heroTitleMain">Atur harimu</span>
+              <span class="headline-tonal" data-i18n="heroTitleSub">Selesaikan tanpa distraksi</span>
+            </h1>
 
-              <h1 class="hero-headline entrance-2">
-                <span class="headline-ink" data-i18n="heroTitleMain">Atur harimu.</span>
-                <span class="headline-tonal" data-i18n="heroTitleSub">Selesaikan tanpa distraksi.</span>
-              </h1>
+            <p class="hero-sublead" data-i18n="heroLead">
+              Timeline tugas harian dengan sub-tugas Cancel &amp; Undo, Focus Timer lokal, dan mode AMOLED Pure Black #000000. Langsung berjalan di perangkat Anda tanpa wajib login.
+            </p>
 
-              <p class="hero-sublead entrance-3" data-i18n="heroLead">
-                Timeline tugas harian dengan sub-tugas Cancel &amp; Undo, Focus Timer bawaan, serta kanvas AMOLED Pure Black #000000. Cepat dibuka dan tersimpan langsung di perangkat Anda.
-              </p>
+            <div class="hero-cta-group">
+              <a class="btn-hero btn-hero-primary" href="./app.html">
+                <span data-i18n="heroCtaWeb">Buka Web App</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
 
-              <div class="hero-cta-group entrance-4">
-                <a class="btn-hero btn-hero-pill btn-hero-primary spring-btn" href="./app.html">
-                  <span data-i18n="heroCtaWeb">Buka Web App</span>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                    <polyline points="12 5 19 12 12 19" />
-                  </svg>
-                </a>
-
-                <a
-                  class="btn-hero btn-hero-pill btn-hero-secondary spring-btn"
-                  href="https://github.com/Zetheron/Zettask/releases/latest"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                  <span data-i18n="heroCtaApk">Unduh APK Beta</span>
-                </a>
-              </div>
-
-              <div class="hero-micropills entrance-5" aria-label="Zettask highlights">
-                <span class="micro-pill" data-i18n="heroPill1">Offline SQLite</span>
-                <span class="micro-pill">AMOLED #000000</span>
-                <span class="micro-pill" data-i18n="heroPill3">16 Bahasa</span>
-                <span class="micro-pill" data-i18n="heroPill4">Tanpa Wajib Login</span>
-              </div>
+              <a
+                class="btn-hero btn-hero-secondary"
+                href="https://github.com/Zetheron/Zettask/releases/latest"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span data-i18n="heroCtaApk">Unduh APK Beta</span>
+              </a>
             </div>
 
-            <!-- RIGHT COLUMN: ZETTASK INTERACTIVE M3 EXPRESSIVE SHOWCASE -->
-            <div class="hero-showcase-col">
-              <!-- Floating Element 1 (Top-Right): Zettask Android Lockscreen Notification -->
-              <div
-                class="hero-float-notif entrance-card-2"
-                data-parallax-y="-16"
-                data-parallax-mouse="-10"
-                aria-label="Android lockscreen notification preview"
-              >
-                <div class="notif-head">
-                  <span class="notif-brand">
-                    <span class="notif-z-icon" aria-hidden="true">Z</span>
-                    <span>Zettask</span>
-                  </span>
-                  <span class="notif-time tabular" data-i18n="heroNotifMeta">Pengingat · 13:30</span>
+            <dl class="hero-facts mono" aria-label="Zettask specifications">
+              <div class="hero-fact">
+                <dt data-i18n="heroFact1Label">Penyimpanan</dt>
+                <dd>SQLite &amp; LocalStorage</dd>
+              </div>
+              <div class="hero-fact">
+                <dt data-i18n="heroFact2Label">Layar OLED</dt>
+                <dd>#000000 murni</dd>
+              </div>
+              <div class="hero-fact">
+                <dt data-i18n="heroFact3Label">Lokalisasi</dt>
+                <dd data-i18n="heroPill3">16 bahasa</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right Column: Single Grounded Product Preview (Daily Timeline + Live Ring/Timer Footer) -->
+          <div class="hero-showcase-col hero-enter hero-enter-delayed">
+            <div class="hero-timeline-card">
+              <div class="htc-header">
+                <div class="htc-title-block">
+                  <span class="htc-eyebrow mono" id="hero-mock-date">Sabtu, 28 Nov</span>
+                  <h2 class="htc-heading" data-i18n="heroCardTitle">Timeline hari ini</h2>
                 </div>
-                <div class="notif-title" data-i18n="heroNotifTitle">Persiapan Rilis Android</div>
-                <div class="notif-sublist">
-                  <span data-i18n="heroNotifSub1">○ Uji kontras AMOLED #000000</span>
-                  <span data-i18n="heroNotifSub2">○ Cek alarm pengingat lokal</span>
-                </div>
+                <span class="htc-progress-count mono tabular" id="hero-task-counter">2/4</span>
               </div>
 
-              <!-- Main Card: Interactive Daily Timeline Card -->
-              <div class="hero-timeline-card entrance-card-1">
-                <div class="htc-header">
-                  <div class="htc-title-block">
-                    <span class="htc-eyebrow mono" id="hero-mock-date">SAB, 28 NOV</span>
-                    <div class="htc-day-row">
-                      <span class="htc-z-mark" aria-hidden="true">Z</span>
-                      <h2 class="htc-heading" data-i18n="heroCardTitle">Timeline Hari Ini</h2>
-                    </div>
-                  </div>
-                  <span class="htc-progress-badge tabular" id="hero-task-counter">2/4</span>
+              <div class="htc-progress-bar-track" aria-hidden="true">
+                <div class="htc-progress-bar-fill" id="hero-timeline-bar" style="width: 50%;"></div>
+              </div>
+
+              <!-- 5-Day Date Strip -->
+              <div class="htc-date-strip tabular" id="hero-date-strip" role="group" aria-label="Date strip"></div>
+
+              <!-- Interactive Task List -->
+              <ul class="hero-live-tasks" id="hero-task-list" aria-label="Interactive daily timeline tasks"></ul>
+
+              <!-- Signature Moment: Sub-task Cancel & Undo -->
+              <div class="htc-subtask-demo" id="hero-subtask-box">
+                <div class="htc-sub-head">
+                  <span class="htc-sub-label" data-i18n="heroSubHeader">Sub-tugas aktif</span>
+                  <span class="htc-sub-count mono tabular" id="hero-sub-badge">1/2 · 50%</span>
                 </div>
-
-                <div class="htc-progress-bar-track" aria-hidden="true">
-                  <div class="htc-progress-bar-fill" id="hero-timeline-bar" style="width: 50%;"></div>
-                </div>
-
-                <!-- 5-Day Date Strip -->
-                <div class="htc-date-strip tabular" id="hero-date-strip" role="group" aria-label="Date strip"></div>
-
-                <!-- Interactive Task List -->
-                <ul class="hero-live-tasks" id="hero-task-list" aria-label="Interactive daily timeline tasks"></ul>
-
-                <!-- Interactive Hero Sub-task Cancel & Undo Strip -->
-                <div class="htc-subtask-demo" id="hero-subtask-box">
-                  <div class="htc-sub-head">
-                    <span class="htc-sub-label" data-i18n="heroSubHeader">Sub-tugas aktif</span>
-                    <span class="htc-sub-count tabular" id="hero-sub-badge">1/2 · 50%</span>
+                <div class="htc-sub-items">
+                  <div class="htc-sub-row is-done">
+                    <span class="htc-sub-dot" aria-hidden="true">
+                      <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+                    </span>
+                    <span class="htc-sub-txt" data-i18n="heroSubDoneItem">Susun skema database SQLite lokal</span>
                   </div>
-                  <div class="htc-sub-items">
-                    <div class="htc-sub-row is-done">
-                      <span class="htc-sub-dot">✓</span>
-                      <span class="htc-sub-txt" data-i18n="heroSubDoneItem">Susun skema database SQLite lokal</span>
-                    </div>
-                    <div class="htc-sub-row" id="hero-cancellable-sub" data-cancelled="false">
-                      <span class="htc-sub-dot" id="hero-cancellable-icon">○</span>
-                      <span class="htc-sub-txt" data-i18n="heroSubCancelItem">Tambahkan SDK iklan pihak ketiga</span>
-                      <button
-                        type="button"
-                        class="htc-sub-action spring-btn"
-                        id="hero-sub-cancel-btn"
-                        aria-label="Batalkan atau pulihkan sub-tugas"
-                      >
-                        ✕
-                      </button>
-                    </div>
-                  </div>
-                  <div class="htc-sub-toast" id="hero-sub-toast" hidden>
-                    <span data-i18n="heroSubToast">Dibatalkan · Dikecualikan dari progres</span>
-                    <button type="button" class="htc-sub-undo" id="hero-sub-undo-btn" data-i18n="bento1Undo">
-                      Urungkan
+                  <div class="htc-sub-row" id="hero-cancellable-sub" data-cancelled="false">
+                    <span class="htc-sub-dot" id="hero-cancellable-icon" aria-hidden="true"></span>
+                    <span class="htc-sub-txt" data-i18n="heroSubCancelItem">Tambahkan SDK iklan pihak ketiga</span>
+                    <button
+                      type="button"
+                      class="htc-sub-action"
+                      id="hero-sub-cancel-btn"
+                      aria-label="Batalkan atau pulihkan sub-tugas"
+                    >
+                      Batalkan
                     </button>
                   </div>
                 </div>
+                <div class="htc-sub-toast" id="hero-sub-toast" hidden>
+                  <span data-i18n="heroSubToast">Dibatalkan · Dikecualikan dari progres</span>
+                  <button type="button" class="htc-sub-undo" id="hero-sub-undo-btn" data-i18n="bento1Undo">
+                    Urungkan
+                  </button>
+                </div>
               </div>
 
-              <!-- Floating Element 2 (Bottom-Left): Live Progress Ring + Focus Timer Pill -->
-              <div
-                class="hero-float-pill entrance-card-3"
-                data-parallax-y="14"
-                data-parallax-mouse="10"
-              >
+              <!-- Docked Instrument Strip: Progress Ring + Focus Timer -->
+              <div class="htc-footer-strip">
                 <div class="hfp-ring-group">
                   <div class="hfp-ring-box">
-                    <svg class="hero-ring-svg" viewBox="0 0 52 52" aria-hidden="true">
-                      <circle cx="26" cy="26" r="20" class="ring-track" stroke-width="5.5" fill="none" />
+                    <svg class="hero-ring-svg" viewBox="0 0 44 44" aria-hidden="true">
+                      <circle cx="22" cy="22" r="17" class="ring-track" stroke-width="4" fill="none" />
                       <circle
-                        cx="26"
-                        cy="26"
-                        r="20"
+                        cx="22"
+                        cy="22"
+                        r="17"
                         id="hero-ring-circle"
                         class="ring-progress"
-                        stroke-width="5.5"
+                        stroke-width="4"
                         fill="none"
-                        stroke-dasharray="125.66"
-                        stroke-dashoffset="62.83"
+                        stroke-dasharray="106.81"
+                        stroke-dashoffset="53.4"
                       />
                     </svg>
-                    <span class="hfp-ring-pct tabular" id="hero-ring-pct">50%</span>
+                    <span class="hfp-ring-pct mono tabular" id="hero-ring-pct">50%</span>
                   </div>
                   <div class="hfp-ring-meta">
-                    <strong class="tabular" id="hero-ring-done-label">2 selesai</strong>
-                    <span data-i18n="heroFloatRingSub">Progres harian</span>
+                    <span class="hfp-meta-primary tabular" id="hero-ring-done-label">2 selesai</span>
+                    <span class="hfp-meta-sub" data-i18n="heroFloatRingSub">Progres harian</span>
                   </div>
                 </div>
-
-                <span class="hfp-divider" aria-hidden="true"></span>
 
                 <div class="hfp-timer-group">
                   <div class="hfp-timer-readout">
                     <span class="live-pulse-indicator" id="hero-timer-dot" aria-hidden="true"></span>
-                    <span class="hfp-digits tabular" id="hero-timer-digits">25:00</span>
+                    <span class="hfp-digits mono tabular" id="hero-timer-digits">25:00</span>
                   </div>
                   <button
                     type="button"
-                    class="hfp-play-btn spring-btn"
+                    class="hfp-play-btn"
                     id="hero-timer-toggle"
                     data-i18n="timerStart"
                   >
@@ -292,11 +261,11 @@
       </div>
     </section>
 
-    <!-- 3A. SECTION SOLUTIONS (3 COLUMN CARDS WITH SPRING HOVER) -->
+    <!-- 3A. SECTION SOLUTIONS -->
     <section class="page-section" id="solutions">
       <div class="container">
         <div class="section-header" data-reveal>
-          <span class="section-pill" data-i18n="solKicker">Solusi</span>
+          <p class="section-kicker mono" data-i18n="solKicker">01 · Solusi</p>
           <h2 class="section-title" data-i18n="solTitle">Dirancang untuk ritme kerja yang tenang dan terukur</h2>
           <p class="section-sub" data-i18n="solSub">
             Tiga fondasi praktis yang membuat pencatatan harian di Web maupun Android terasa ringan sejak detik pertama dibuka.
@@ -306,205 +275,197 @@
         <div class="solutions-grid">
           <article class="solution-card" data-reveal style="--stagger: 0ms;">
             <div class="sol-icon" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <ellipse cx="12" cy="5" rx="9" ry="3" />
                 <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
                 <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
               </svg>
             </div>
-            <h3 class="sol-title" data-i18n="sol1Title">Penyimpanan Lokal Offline-First</h3>
+            <h3 class="sol-title" data-i18n="sol1Title">Penyimpanan lokal offline-first</h3>
             <p class="sol-desc" data-i18n="sol1Desc">
               Bekerja penuh tanpa sinyal internet menggunakan SQLite di Android dan penyimpanan lokal di Web. Tidak ada paksaan membuat akun sebelum mencatat.
             </p>
           </article>
 
-          <article class="solution-card" data-reveal style="--stagger: 90ms;">
+          <article class="solution-card" data-reveal style="--stagger: 50ms;">
             <div class="sol-icon" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M9 11l3 3L22 4" />
                 <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
               </svg>
             </div>
-            <h3 class="sol-title" data-i18n="sol2Title">Sub-tugas Cerdas (Cancel &amp; Undo)</h3>
+            <h3 class="sol-title" data-i18n="sol2Title">Sub-tugas dengan Cancel &amp; Undo</h3>
             <p class="sol-desc" data-i18n="sol2Desc">
               Rencana berubah di tengah hari? Batalkan sub-tugas tanpa menghapus riwayatnya dan tanpa merusak persentase penyelesaian tugas utama.
             </p>
           </article>
 
-          <article class="solution-card" data-reveal style="--stagger: 180ms;">
+          <article class="solution-card" data-reveal style="--stagger: 100ms;">
             <div class="sol-icon" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="9" />
                 <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" />
               </svg>
             </div>
             <h3 class="sol-title" data-i18n="sol3Title">Material You &amp; AMOLED #000000</h3>
             <p class="sol-desc" data-i18n="sol3Desc">
-              Menyatu dengan palet Dynamic Color Android 12+, hemat baterai di layar OLED lewat kanvas hitam murni #000000, serta memiliki 5 warna aksen pilihan.
+              Menyatu dengan palet Dynamic Color Android 12+, hemat daya di layar OLED lewat kanvas hitam murni #000000, serta menyediakan 5 warna aksen pilihan.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3B. SECTION FEATURES (2x2 INTERACTIVE BENTO GRID) -->
+    <!-- 3B. SECTION FEATURES (ASYMMETRIC INTERACTIVE GRID) -->
     <section class="page-section" id="features">
       <div class="container">
         <div class="section-header" data-reveal>
-          <span class="section-pill" data-i18n="featKicker">Fitur Interaktif</span>
-          <h2 class="section-title" data-i18n="featTitle">Coba langsung fitur inti Zettask di halaman ini</h2>
+          <p class="section-kicker mono" data-i18n="featKicker">02 · Fitur interaktif</p>
+          <h2 class="section-title" data-i18n="featTitle">Coba langsung alat kerja inti Zettask di halaman ini</h2>
           <p class="section-sub" data-i18n="featSub">
-            Setiap kartu di bawah ini aktif dan interaktif. Batalkan sub-tugas, jalankan pengatur waktu fokus, atau ganti warna seluruh halaman.
+            Setiap panel di bawah ini aktif. Batalkan sub-tugas, jalankan sesi fokus, atau ubah tema seluruh halaman.
           </p>
         </div>
 
-        <div class="bento-2x2">
-          <!-- BENTO 1: Sub-tasks Cancel (✕) + Sliding Undo Snackbar -->
-          <article class="bento-card" data-reveal style="--stagger: 0ms;">
-            <div class="bento-playground">
-              <div class="bento-ui-card">
-                <div class="bento-ui-top">
-                  <strong data-i18n="bento1Parent">Persiapan Rilis Produk</strong>
-                  <span class="bento-pill tabular" id="bento-sub-progress">1/3 aktif (33%)</span>
-                </div>
+        <div class="bento-asymmetric">
+          <!-- BENTO 1 (Wide): Sub-tasks Cancel + Sliding Undo Snackbar -->
+          <article class="bento-card bento-wide" data-reveal style="--stagger: 0ms;">
+            <div class="bento-ui-card">
+              <div class="bento-ui-top">
+                <span class="bento-ui-title" data-i18n="bento1Parent">Persiapan rilis produk</span>
+                <span class="bento-meta mono tabular" id="bento-sub-progress">1/3 aktif (33%)</span>
+              </div>
 
-                <div class="bento-sub-list" id="bento-subtask-list"></div>
+              <div class="bento-sub-list" id="bento-subtask-list"></div>
 
-                <div class="bento-sliding-snackbar" id="bento-snackbar" hidden>
-                  <span id="bento-snackbar-text" data-i18n="bento1Toast">Sub-tugas dibatalkan</span>
-                  <button type="button" class="bento-undo-btn spring-btn" id="bento-undo-btn" data-i18n="bento1Undo">
-                    Urungkan
-                  </button>
-                </div>
+              <div class="bento-sliding-snackbar" id="bento-snackbar" hidden>
+                <span id="bento-snackbar-text" data-i18n="bento1Toast">Sub-tugas dibatalkan</span>
+                <button type="button" class="bento-undo-btn" id="bento-undo-btn" data-i18n="bento1Undo">
+                  Urungkan
+                </button>
               </div>
             </div>
 
             <div class="bento-info">
-              <h3 class="bento-heading" data-i18n="bento1Title">Sub-tugas dengan Cancel (✕) &amp; Undo Snackbar</h3>
+              <h3 class="bento-heading" data-i18n="bento1Title">Sub-tugas dengan Cancel &amp; Undo 5 detik</h3>
               <p class="bento-copy" data-i18n="bento1Desc">
-                Klik centang atau tombol ✕ di atas. Sub-tugas yang dibatalkan langsung dikecualikan dari hitungan progres aktif dan dilengkapi tombol Urungkan.
+                Klik centang atau batalkan item di atas. Sub-tugas yang dibatalkan dikecualikan dari hitungan progres aktif dan memunculkan bilah Urungkan.
               </p>
             </div>
           </article>
 
-          <!-- BENTO 2: Mini Focus Timer (Pomodoro / Break / Stopwatch) -->
-          <article class="bento-card" data-reveal style="--stagger: 90ms;">
-            <div class="bento-playground">
-              <div class="bento-ui-card bento-timer-ui">
-                <div class="bento-mode-tabs" id="bento-timer-modes" role="group" aria-label="Timer mode">
-                  <button type="button" class="b-mode-tab is-active" data-bento-mode="pomodoro">Pomodoro 25m</button>
-                  <button type="button" class="b-mode-tab" data-bento-mode="break">Rehat 5m</button>
-                  <button type="button" class="b-mode-tab" data-bento-mode="stopwatch">Stopwatch</button>
-                </div>
+          <!-- BENTO 2 (Narrow): Mini Focus Timer -->
+          <article class="bento-card bento-narrow" data-reveal style="--stagger: 50ms;">
+            <div class="bento-ui-card bento-timer-ui">
+              <div class="bento-mode-tabs" id="bento-timer-modes" role="group" aria-label="Timer mode">
+                <button type="button" class="b-mode-tab is-active" data-bento-mode="pomodoro">25m</button>
+                <button type="button" class="b-mode-tab" data-bento-mode="break">5m</button>
+                <button type="button" class="b-mode-tab" data-bento-mode="stopwatch">Stopwatch</button>
+              </div>
 
-                <div class="bento-clock-readout tabular" id="bento-clock-readout">25:00</div>
+              <div class="bento-clock-readout mono tabular" id="bento-clock-readout">25:00</div>
 
-                <div class="bento-clock-actions">
-                  <button type="button" class="btn-bento-primary spring-btn" id="bento-clock-toggle" data-i18n="timerStart">
-                    Mulai
-                  </button>
-                  <button type="button" class="btn-bento-ghost spring-btn" id="bento-clock-reset">
-                    Reset
-                  </button>
-                </div>
+              <div class="bento-clock-actions">
+                <button type="button" class="btn-bento-primary" id="bento-clock-toggle" data-i18n="timerStart">
+                  Mulai
+                </button>
+                <button type="button" class="btn-bento-ghost" id="bento-clock-reset">
+                  Reset
+                </button>
               </div>
             </div>
 
             <div class="bento-info">
-              <h3 class="bento-heading" data-i18n="bento2Title">Focus Timer (Pomodoro &amp; Stopwatch)</h3>
+              <h3 class="bento-heading" data-i18n="bento2Title">Focus Timer bawaan</h3>
               <p class="bento-copy" data-i18n="bento2Desc">
-                Mulai sesi fokus 25 menit, istirahat singkat 5 menit, atau hitung waktu kerja secara presisi tanpa berpindah tab.
+                Mulai sesi fokus 25 menit, jeda singkat 5 menit, atau hitung durasi kerja terbuka tanpa berpindah halaman.
               </p>
             </div>
           </article>
 
-          <!-- BENTO 3: Live Progress Ring SVG Responding to Task Completion -->
-          <article class="bento-card" data-reveal style="--stagger: 60ms;">
-            <div class="bento-playground">
-              <div class="bento-ui-card bento-ring-ui">
-                <div class="bento-ring-graphic">
-                  <svg class="bento-live-svg" viewBox="0 0 120 120" aria-hidden="true">
-                    <circle cx="60" cy="60" r="46" class="ring-track" stroke-width="10" fill="none" />
-                    <circle
-                      cx="60"
-                      cy="60"
-                      r="46"
-                      id="bento-live-ring"
-                      class="ring-progress"
-                      stroke-width="10"
-                      fill="none"
-                      stroke-dasharray="289.03"
-                      stroke-dashoffset="289.03"
-                    />
-                  </svg>
-                  <div class="bento-ring-val tabular" id="bento-ring-pct">50%</div>
-                </div>
+          <!-- BENTO 3 (Narrow): Live Progress Ring SVG -->
+          <article class="bento-card bento-narrow" data-reveal style="--stagger: 40ms;">
+            <div class="bento-ui-card bento-ring-ui">
+              <div class="bento-ring-graphic">
+                <svg class="bento-live-svg" viewBox="0 0 112 112" aria-hidden="true">
+                  <circle cx="56" cy="56" r="46" class="ring-track" stroke-width="8" fill="none" />
+                  <circle
+                    cx="56"
+                    cy="56"
+                    r="46"
+                    id="bento-live-ring"
+                    class="ring-progress"
+                    stroke-width="8"
+                    fill="none"
+                    stroke-dasharray="289.03"
+                    stroke-dashoffset="144.51"
+                  />
+                </svg>
+                <div class="bento-ring-val mono tabular" id="bento-ring-pct">50%</div>
+              </div>
 
-                <div class="bento-ring-controls">
-                  <div class="bento-stat-row tabular">
-                    <span data-i18n="bento3CompletedLabel">Tugas Demo Selesai</span>
-                    <strong id="bento-ring-fraction">2 / 4</strong>
-                  </div>
-                  <button type="button" class="btn-bento-primary spring-btn" id="bento-step-task-btn" data-i18n="bento3TriggerBtn">
-                    Centang Tugas Berikutnya
+              <div class="bento-ring-controls">
+                <div class="bento-stat-row tabular">
+                  <span data-i18n="bento3CompletedLabel">Tugas demo selesai</span>
+                  <span class="mono" id="bento-ring-fraction">2 / 4</span>
+                </div>
+                <button type="button" class="btn-bento-primary" id="bento-step-task-btn" data-i18n="bento3TriggerBtn">
+                  Centang tugas berikutnya
+                </button>
+              </div>
+            </div>
+
+            <div class="bento-info">
+              <h3 class="bento-heading" data-i18n="bento3Title">Grafik progres real-time</h3>
+              <p class="bento-copy" data-i18n="bento3Desc">
+                Cincin progres vektor dengan angka tabular yang terhubung langsung ke status daftar tugas Anda.
+              </p>
+            </div>
+          </article>
+
+          <!-- BENTO 4 (Wide): Live Page-Wide Theme Studio -->
+          <article class="bento-card bento-wide" data-reveal style="--stagger: 90ms;">
+            <div class="bento-ui-card bento-studio-ui" id="bento-theme-studio">
+              <div class="studio-row">
+                <span class="studio-label" data-i18n="studioSurfaceLabel">Mode kanvas</span>
+                <div class="studio-mode-pills" role="group" aria-label="Canvas theme">
+                  <button type="button" class="studio-mode-btn" data-page-theme="light">Light</button>
+                  <button type="button" class="studio-mode-btn" data-page-theme="dark">Dark</button>
+                  <button type="button" class="studio-mode-btn" data-page-theme="amoled">AMOLED #000</button>
+                </div>
+              </div>
+
+              <div class="studio-row">
+                <span class="studio-label" data-i18n="studioAccentLabel">Warna aksen halaman</span>
+                <div class="studio-swatch-row" role="group" aria-label="Page accent color">
+                  <button type="button" class="studio-swatch" data-page-accent="indigo" title="Indigo" aria-label="Indigo">
+                    <span class="sw-circle is-indigo"></span>
+                  </button>
+                  <button type="button" class="studio-swatch" data-page-accent="sage" title="Sage" aria-label="Sage">
+                    <span class="sw-circle is-sage"></span>
+                  </button>
+                  <button type="button" class="studio-swatch" data-page-accent="terracotta" title="Terracotta" aria-label="Terracotta">
+                    <span class="sw-circle is-terracotta"></span>
+                  </button>
+                  <button type="button" class="studio-swatch" data-page-accent="amber" title="Amber" aria-label="Amber">
+                    <span class="sw-circle is-amber"></span>
+                  </button>
+                  <button type="button" class="studio-swatch" data-page-accent="monochrome" title="Monochrome" aria-label="Monochrome">
+                    <span class="sw-circle is-monochrome"></span>
                   </button>
                 </div>
               </div>
-            </div>
 
-            <div class="bento-info">
-              <h3 class="bento-heading" data-i18n="bento3Title">Live Progress Ring &amp; Statistik Konsistensi</h3>
-              <p class="bento-copy" data-i18n="bento3Desc">
-                Grafik cincin vektor mulus dengan angka tabular-nums yang terhubung langsung ke penyelesaian daftar tugas Anda secara real-time.
-              </p>
-            </div>
-          </article>
-
-          <!-- BENTO 4: Live Page-Wide Theme Studio (3 Themes + 5 Accents) -->
-          <article class="bento-card" data-reveal style="--stagger: 150ms;">
-            <div class="bento-playground">
-              <div class="bento-ui-card bento-studio-ui" id="bento-theme-studio">
-                <div class="studio-row">
-                  <span class="studio-label" data-i18n="studioSurfaceLabel">MODE KANVAS</span>
-                  <div class="studio-mode-pills" role="group" aria-label="Canvas theme">
-                    <button type="button" class="studio-mode-btn" data-page-theme="light">Light</button>
-                    <button type="button" class="studio-mode-btn" data-page-theme="dark">Dark</button>
-                    <button type="button" class="studio-mode-btn" data-page-theme="amoled">AMOLED #000</button>
-                  </div>
-                </div>
-
-                <div class="studio-row">
-                  <span class="studio-label" data-i18n="studioAccentLabel">5 WARNA AKSEN HALAMAN</span>
-                  <div class="studio-swatch-row" role="group" aria-label="Page accent color">
-                    <button type="button" class="studio-swatch spring-pop" data-page-accent="indigo" title="Indigo" aria-label="Indigo">
-                      <span class="sw-circle is-indigo"></span>
-                    </button>
-                    <button type="button" class="studio-swatch spring-pop" data-page-accent="sage" title="Sage" aria-label="Sage">
-                      <span class="sw-circle is-sage"></span>
-                    </button>
-                    <button type="button" class="studio-swatch spring-pop" data-page-accent="terracotta" title="Terracotta" aria-label="Terracotta">
-                      <span class="sw-circle is-terracotta"></span>
-                    </button>
-                    <button type="button" class="studio-swatch spring-pop" data-page-accent="amber" title="Amber" aria-label="Amber">
-                      <span class="sw-circle is-amber"></span>
-                    </button>
-                    <button type="button" class="studio-swatch spring-pop" data-page-accent="monochrome" title="Monochrome" aria-label="Monochrome">
-                      <span class="sw-circle is-monochrome"></span>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="studio-live-note">
-                  <span class="studio-active-dot" aria-hidden="true"></span>
-                  <span id="studio-status-text">Indigo · Light</span>
-                </div>
+              <div class="studio-live-note mono">
+                <span class="studio-active-dot" aria-hidden="true"></span>
+                <span id="studio-status-text">Indigo · Light</span>
               </div>
             </div>
 
             <div class="bento-info">
-              <h3 class="bento-heading" data-i18n="bento4Title">Theme Studio (Light, Dark, AMOLED &amp; 5 Aksen)</h3>
+              <h3 class="bento-heading" data-i18n="bento4Title">Light, Dark, AMOLED &amp; 5 warna aksen</h3>
               <p class="bento-copy" data-i18n="bento4Desc">
-                Klik salah satu warna aksen atau mode latar di atas untuk mengubah tampilan seluruh halaman ini sekaligus menyimpannya ke Zettask Web App.
+                Pilih warna aksen atau mode latar di atas untuk mengubah tampilan halaman ini sekaligus menyimpannya ke Zettask Web App.
               </p>
             </div>
           </article>
@@ -516,36 +477,35 @@
     <section class="page-section" id="principles">
       <div class="container">
         <div class="section-header" data-reveal>
-          <span class="section-pill" data-i18n="prinKicker">Prinsip &amp; Ekosistem Android</span>
-          <h2 class="section-title" data-i18n="prinTitle">Janji privasi tegas dan akses cepat dari layar beranda</h2>
+          <p class="section-kicker mono" data-i18n="prinKicker">03 · Prinsip &amp; widget Android</p>
+          <h2 class="section-title" data-i18n="prinTitle">Privasi jelas dan akses langsung dari layar utama</h2>
           <p class="section-sub" data-i18n="prinSub">
-            Dibangun tanpa iklan dan dilengkapi widget layar beranda Android agar agenda hari ini selalu terlihat dalam sekali pandang.
+            Dibangun bebas iklan dan dilengkapi widget layar beranda Android agar agenda hari ini terlihat dalam sekali pandang.
           </p>
         </div>
 
-        <!-- 3 Pillar Principles -->
         <div class="principles-grid">
           <article class="principle-card" data-reveal style="--stagger: 0ms;">
-            <span class="prin-eyebrow">100% FREE · 0 ADS</span>
-            <h3 class="prin-title" data-i18n="prin1Title">Tanpa Iklan &amp; Tanpa Keramaian</h3>
+            <span class="prin-eyebrow mono" data-i18n="prin1Meta">Gratis · Tanpa iklan</span>
+            <h3 class="prin-title" data-i18n="prin1Title">Ruang kerja bersih dari distraksi</h3>
             <p class="prin-desc" data-i18n="prin1Desc">
-              Nol banner promosi, nol pop-up pengganggu, dan nol SDK pelacak lintas aplikasi. Ruang layar murni didedikasikan untuk daftar tugas Anda.
+              Nol banner promosi, nol pop-up pengganggu, dan nol SDK pelacak lintas aplikasi. Layar murni didedikasikan untuk jadwal Anda.
             </p>
           </article>
 
-          <article class="principle-card" data-reveal style="--stagger: 90ms;">
-            <span class="prin-eyebrow">OFFLINE-FIRST · NO DATA LOSS</span>
-            <h3 class="prin-title" data-i18n="prin2Title">Data Sepenuhnya Milik Anda</h3>
+          <article class="principle-card" data-reveal style="--stagger: 50ms;">
+            <span class="prin-eyebrow mono" data-i18n="prin2Meta">Offline-first · Ekspor CSV</span>
+            <h3 class="prin-title" data-i18n="prin2Title">Data sepenuhnya milik Anda</h3>
             <p class="prin-desc" data-i18n="prin2Desc">
-              Tersimpan aman di perangkat lokal, dapat diekspor ke CSV kapan saja, dan tidak pernah mengunci akses catatan Anda di balik kewajiban login.
+              Tersimpan aman di perangkat lokal, dapat diekspor ke CSV kapan saja, dan tidak pernah mengunci catatan Anda di balik kewajiban login.
             </p>
           </article>
 
-          <article class="principle-card" data-reveal style="--stagger: 180ms;">
-            <span class="prin-eyebrow">60FPS · INSTANT SPEED</span>
-            <h3 class="prin-title" data-i18n="prin3Title">Terbuka Instan &amp; Responsif</h3>
+          <article class="principle-card" data-reveal style="--stagger: 100ms;">
+            <span class="prin-eyebrow mono" data-i18n="prin3Meta">60fps · Kunci biometrik</span>
+            <h3 class="prin-title" data-i18n="prin3Title">Terbuka instan saat dibutuhkan</h3>
             <p class="prin-desc" data-i18n="prin3Desc">
-              Pembacaan database lokal yang instan dipadukan dengan transisi pegas ringan dan kunci keamanan biometrik bawaan Android.
+              Pembacaan database lokal yang cepat dipadukan dengan kunci keamanan biometrik bawaan sistem operasi Android.
             </p>
           </article>
         </div>
@@ -553,12 +513,12 @@
         <!-- Android Home Screen Widget Visualization -->
         <div class="android-widget-showcase" data-reveal>
           <div class="widget-showcase-copy">
-            <span class="section-pill" data-i18n="widgetBadge">Android Home Screen Widget</span>
+            <p class="section-kicker mono" data-i18n="widgetBadge">Android Home Screen Widget</p>
             <h3 class="widget-showcase-title" data-i18n="widgetTitle">
               Centang agenda hari ini langsung dari layar utama Android
             </h3>
             <p class="widget-showcase-desc" data-i18n="widgetDesc">
-              Hadir dalam tiga gaya permukaan: Standard terang bersih, AMOLED hitam pekat #000000, dan Translucent yang menyatu dengan wallpaper favorit Anda.
+              Tersedia dalam tiga permukaan: Standard terang bersih, AMOLED hitam murni #000000, dan Translucent yang menyatu dengan wallpaper perangkat.
             </p>
 
             <div class="widget-style-switcher" id="android-widget-styles" role="group" aria-label="Android widget style">
@@ -569,7 +529,7 @@
 
             <div class="widget-cta-row">
               <a
-                class="btn-hero btn-hero-primary spring-btn"
+                class="btn-hero btn-hero-primary"
                 href="https://github.com/Zetheron/Zettask/releases/latest"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -577,14 +537,14 @@
               >
                 Pasang APK Android Beta
               </a>
-              <a class="btn-hero btn-hero-secondary spring-btn" href="./app.html" data-i18n="widgetCtaWeb">
+              <a class="btn-hero btn-hero-secondary" href="./app.html" data-i18n="widgetCtaWeb">
                 Coba Zettask Web
               </a>
             </div>
           </div>
 
           <div class="android-homescreen-frame" aria-label="Android home screen widget preview">
-            <div class="android-statusbar tabular" aria-hidden="true">
+            <div class="android-statusbar mono tabular" aria-hidden="true">
               <span>09:41</span>
               <span class="android-punchhole"></span>
               <span>5G · 94%</span>
@@ -600,26 +560,26 @@
               <div class="zhw-head">
                 <div class="zhw-brand">
                   <span class="zhw-dot"></span>
-                  <strong data-i18n="widgetHeader">Zettask · Hari Ini</strong>
+                  <span class="zhw-brand-title" data-i18n="widgetHeader">Zettask · Hari ini</span>
                 </div>
-                <span class="zhw-count tabular" id="zhw-count">1/3</span>
+                <span class="zhw-count mono tabular" id="zhw-count">1/3</span>
               </div>
 
               <div class="zhw-list" id="zhw-task-list">
                 <button type="button" class="zhw-item is-done" data-zhw-item>
                   <span class="zhw-box">✓</span>
                   <span class="zhw-txt" data-i18n="widgetItem1">Olahraga pagi 25 menit</span>
-                  <span class="zhw-time tabular">07:00</span>
+                  <span class="zhw-time mono tabular">07:00</span>
                 </button>
                 <button type="button" class="zhw-item" data-zhw-item>
                   <span class="zhw-box"></span>
                   <span class="zhw-txt" data-i18n="widgetItem2">Sinkronisasi desain produk</span>
-                  <span class="zhw-time tabular">10:30</span>
+                  <span class="zhw-time mono tabular">10:30</span>
                 </button>
                 <button type="button" class="zhw-item" data-zhw-item>
                   <span class="zhw-box"></span>
                   <span class="zhw-txt" data-i18n="widgetItem3">Bayar tagihan internet</span>
-                  <span class="zhw-time tabular">16:00</span>
+                  <span class="zhw-time mono tabular">16:00</span>
                 </button>
               </div>
             </div>
@@ -639,9 +599,9 @@
       <div>
         <a class="brand" href="./index.html">
           <svg class="brand-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-            <rect width="64" height="64" rx="16" fill="#0A0A0A" />
-            <circle cx="18.5" cy="18.5" r="6" class="brand-logo-dot" />
-            <path d="M29 18.5H47L19 45.5H47" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <rect width="64" height="64" rx="14" fill="#141416" />
+            <circle cx="18.5" cy="18.5" r="5.5" class="brand-logo-dot" />
+            <path d="M29 18.5H47L19 45.5H47" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span>Zettask</span>
         </a>
@@ -675,7 +635,7 @@
       </div>
 
       <div>
-        <h3 class="footer-col-title" data-i18n="footerColLegal">Kepatuhan &amp; Kontak</h3>
+        <h3 class="footer-col-title" data-i18n="footerColLegal">Kepatuhan &amp; kontak</h3>
         <ul class="footer-list">
           <li><a href="./privacy-policy.html" data-i18n="footerLinkPrivacy">Kebijakan Privasi</a></li>
           <li><a href="./delete-account.html" data-i18n="footerLinkDelete">Permintaan Hapus Akun</a></li>
@@ -686,7 +646,7 @@
 
     <div class="footer-bottom">
       <span>&copy; 2026 Zetheron</span>
-      <span class="mono" data-i18n="footerBottomRight">Offline-First · Android &amp; Web</span>
+      <span class="mono" data-i18n="footerBottomRight">Offline-first · Android &amp; Web</span>
     </div>
   </footer>
 

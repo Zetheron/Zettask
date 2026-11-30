@@ -525,7 +525,7 @@
             var rightActions = sub.cancelled
               ? '<span class="subtask-cancelled-tag">Dibatalkan</span>' +
                 '<button type="button" class="subtask-btn" data-action="restore-subtask" data-task-id="' + escapeHtml(task.id) + '" data-sub-id="' + escapeHtml(sub.id) + '" title="Pulihkan sub-tugas">Pulihkan</button>' +
-                '<button type="button" class="subtask-btn is-cancel" data-action="delete-subtask" data-task-id="' + escapeHtml(task.id) + '" data-sub-id="' + escapeHtml(sub.id) + '" aria-label="Hapus sub-tugas">🗑</button>'
+                '<button type="button" class="subtask-btn is-cancel" data-action="delete-subtask" data-task-id="' + escapeHtml(task.id) + '" data-sub-id="' + escapeHtml(sub.id) + '" aria-label="Hapus sub-tugas"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button>'
               : '<button type="button" class="subtask-btn is-cancel" data-action="cancel-subtask" data-task-id="' + escapeHtml(task.id) + '" data-sub-id="' + escapeHtml(sub.id) + '" title="Batalkan sub-tugas (dikecualikan dari progres aktif)" aria-label="Batalkan sub-tugas">✕</button>';
 
             return (
@@ -562,7 +562,7 @@
           titleControl +
           '<div class="task-actions">' +
           '<button type="button" class="task-act-btn" data-action="open-subtask-input" data-task-id="' + escapeHtml(task.id) + '" title="Tambah sub-tugas">+ Sub</button>' +
-          '<button type="button" class="task-act-btn" data-action="edit-btn" data-task-id="' + escapeHtml(task.id) + '" aria-label="Edit judul tugas" title="Edit judul">✎</button>' +
+          '<button type="button" class="task-act-btn" data-action="edit-btn" data-task-id="' + escapeHtml(task.id) + '" aria-label="Edit judul tugas" title="Edit judul"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>' +
           '<button type="button" class="task-act-btn is-danger" data-action="delete-task" data-task-id="' + escapeHtml(task.id) + '" aria-label="Hapus tugas" title="Hapus tugas">✕</button>' +
           '</div>' +
           '</div>' +
@@ -873,7 +873,7 @@
           if (ui.timerMode === 'pomodoro') elapsedFocusTicks += 1;
         } else {
           stopTimer();
-          showUndoSnackbar('Sesi waktu selesai!', null);
+          showUndoSnackbar('Sesi waktu selesai', null);
           return;
         }
       }
